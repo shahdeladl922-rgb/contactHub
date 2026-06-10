@@ -1,0 +1,749 @@
+@font-face {
+    font-family:'Inter, sans-serif' ;
+    src: url(../webfonts/static/Inter_18pt-Regular.ttf) format('truetype');
+}
+
+:root{
+    --font-body:'Inter, sans-serif' ;
+    --white-color:#fff;
+    --black-color:#000;
+    --gradient:linear-gradient(135deg ,#7927FD 30%,#6C2FFB 50%,#6A31FB 70%,#5A36F8 100%);
+    --gradient2:linear-gradient(90deg ,#7D25FD 30%,#722CFC 50%,#6532FA 70%,#5538F7 100%);
+    --gray-color:#6A7282;
+    --hover-color:#364153;
+    --yellow-color:#FFB900;
+    --heart-color:#FF2056;
+}
+
+
+body{
+    background-color:#F8FAFC ;
+}
+/* color */
+.red{
+    color: #ec003f;
+}
+.purple{
+    color: #7f22fe;
+}
+.gray{
+    color: #364153;
+}
+
+.gray2{
+    color: #6a7282;
+}
+.gray3{
+    color:#99a1af;
+}
+.black{
+    color:#101828 ;
+}
+
+/* fonts */
+.font-body{
+    font-family: var(--font-body);
+}
+.f400-10{
+    font-size: 10px;
+    font-weight: 400;
+}
+.f500-11{
+    font-size: 11px;
+    font-weight: 500;
+}
+.f400-12{
+    font-size: 12px;
+    font-weight: 400;
+}
+.f400-14{
+    font-size: 14px;
+    font-weight: 400;
+}
+.f500-14{
+    font-size: 14px;
+    font-weight: 500;
+}
+.f600-14{
+    font-size: 14px;
+    font-weight: 600;
+}
+.f700-14{
+    font-size: 14px;
+    font-weight: 700;
+}
+.f500-16{
+    font-size: 16px;
+    font-weight: 500;
+}
+.f600-16{
+    font-size: 16px;
+    font-weight: 600;
+}
+.f600-18{
+    font-size: 18px;
+    font-weight: 600;
+}
+.f700-20{
+    font-size: 20px;
+    font-weight: 700;
+}
+.f700-24{
+    font-size: 24px;
+    font-weight: 700;
+}
+.f700-30{
+    font-size:30px;
+    font-weight: 700;
+}
+
+/* navbar */
+#navbar{
+    background-color: #fff;
+}
+.border-b{
+    border-bottom:1px solid #e9f4fc;
+}
+.icon-nav svg{
+    width: 40px;
+    color: white;
+   background-image: var(--gradient);
+    padding: 10px;
+    border-radius: 12px;
+}
+.plus-icon svg{
+    width: 10px;
+    color: white;
+}
+.btn-primary {
+   background-image: var(--gradient2);
+   --bs-btn-border-color: transparent;
+}
+.btn-hover{
+    transition: all 0.3s ease;
+}
+.btn-hover:hover{
+    transform: translateY(-3px);
+    box-shadow: 0px 3px 8px #814cec98;
+}
+img[alt=avatar-4]{
+    width: 40px;
+    border-radius: 12px;
+}
+.btn-custom{
+    padding: 7px 16px;
+    border-radius: 12px;
+}
+.icon-log svg{
+    width: 30px;
+    color:var(--gray-color) ;
+    padding: 8px;  
+    transition: color 0.3s ease; 
+}
+.icon-log svg:hover{
+   color:var(--hover-color) ; 
+}
+.btn-log{
+    width: 40px;
+    aspect-ratio: 1/1;
+    background-color: var(--white-color);
+    border-radius: 12px;
+    transition:background-color 0.3s ease ;
+}
+.btn-log:hover{
+    background-color:#F3F4F6 ;
+}
+/* main-content */
+.main-content{
+    background-color:#F8FAFC ;
+    padding: 100px 16px 24px;
+}
+
+/* form */
+.true-icon svg{
+    width: 12px;
+    color: var(--white-color);
+    margin-right: 3px;
+}
+.custom{
+    padding: 12px 20px;
+    border-radius: 14px;
+}
+.shadow{
+    transition: box-shadow 0.3s ease;
+}
+.shadow:hover{
+    box-shadow: 0px 8px 16px #ac9dcb !important;
+}
+.btn-secondary {
+    --bs-btn-bg: #c9cdd02c;
+    --bs-btn-border-color:transparent;
+    --bs-btn-color:#364153;
+    --bs-btn-hover-color:#364153;
+    --bs-btn-hover-bg:  #c9cdd083;
+    --bs-btn-hover-border-color: transparent;
+}
+.modal-dialog{
+    padding: 16px;
+}
+
+.modal-header{
+    padding: 16px 24px;
+    border-bottom:1px solid #e1e1e17b;
+}
+.modal-content{
+    border-radius:16px
+}
+
+.modal-footer{
+   justify-content: center;  
+       flex-wrap:wrap;
+       padding: 18px;
+}
+
+
+.photo-icon svg {
+    width: 96px;
+    aspect-ratio: 1/1;
+    padding: 30px;
+    color: var(--white-color);
+    border-radius: 50%;
+    background-image:linear-gradient(to right bottom, oklch(0.707 0.165 254.624) 0%, oklch(0.546 0.245 262.881) 100%) ;
+}
+
+.photo-wraper{
+width: 96px;
+aspect-ratio: 1/1;
+ border-radius: 50%;   
+    color: var(--white-color);
+     background-image:linear-gradient(to right bottom, oklch(0.707 0.165 254.624) 0%, oklch(0.546 0.245 262.881) 100%) ;
+}
+.photo-wraper img{
+    width: 100%;
+    height: 100%;
+border-radius: 100%;
+}
+.camera svg{
+    width: 16px;
+    color: var(--gray-color);
+}
+#photoImage{
+    display: none;
+}
+.label-photo{
+    background-color: #e5e5e538;
+    width: fit-content;
+    padding: 8px 16px;
+    border-radius: 12px;
+    transition:background-color 0.3s ease ;
+}
+.label-photo:hover{
+    background-color: #c8c8c88c;
+}
+.error-border {
+  border: 1px solid red !important;
+}
+.input-style{
+    padding: 12px 16px;
+    border-radius: 12px;
+    border:1px solid #bebebe51;
+    outline: none;
+    background-color: #e3e3e33e;
+}
+.input-style:focus{
+    background-color: #fff;
+    border: 1px solid #846fe2;
+    box-shadow: 0px 0px 4px  #4b3e84a2;
+}
+
+.form{
+    min-height: 0px;
+    overflow-y: auto;
+    max-height: 90vh;
+}
+.form-container::-webkit-scrollbar {
+    display: none;
+}
+
+textarea{
+    resize: none;
+}
+
+.star-icon svg{
+    width: 15px;
+    color: var(--yellow-color);
+}
+.heart-icon svg{
+    width: 15px;
+    color: var(--heart-color);
+}
+
+
+input[type=checkbox]{
+    width: 18px;
+    height: 18px;
+}
+select {
+    appearance: none;
+}
+.modal-footer{
+    border-top:none;
+}
+.btn-close{
+    width: 20px;
+    height: 20px;
+    --bs-btn-close-focus-shadow:none;
+    transition: background-color 0.3s ease;
+    --bs-btn-close-bg:none;
+    border-radius: 12px;
+}
+.close-icon svg{
+    width: 13px;
+    height: 18px;
+}
+.btn-close:hover{
+    background-color:#c3c3c33e ;
+}
+
+/* section */
+.section{ 
+    margin-bottom: 32px;
+}
+
+/* total */
+.people-icon svg{
+    width: 44px;
+    height: 44px;
+    padding: 14px;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg,#2779FF 30%,#1F6FFF 70%,#1863FD 100%);
+    color: white;
+}
+.star1-icon svg{
+    width: 44px;
+    height: 44px;
+    padding: 14px;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg,#FFAB00 30%,#FF9600 70%,#FF7F00 100%);
+    color: white;
+}
+.heart1-icon svg{
+    width: 44px;
+    height: 44px;
+    padding: 14px;
+    border-radius: 12px;
+    background-image: linear-gradient(135deg,#FC1A4E 30%,#F50A3D 70%,#EC0023 100%);
+    color: white;
+}
+
+#total{
+   padding: 16px; 
+   border-radius: 12px;
+   box-shadow: 0px 1px 2px #aaaaaa78;
+   border: 1px solid  #aaaaaa1e;
+   transition:box-shadow 0.3s ease ;
+}
+#total:hover{
+    box-shadow: 0px 3px 4px #aaaaaa84;
+}
+
+.search-icon svg{
+    width: 15px;
+    color:oklch(72.023% 0.00863 254.043 / 0.993);
+}
+.search{
+    padding: 14px 16px 14px 44px;
+    border-radius: 12px;
+   border:1px solid #bebebe51;
+    outline: none;
+    background-color:white;
+}
+
+.search:focus{
+   background-color: #fff;
+    border: 1px solid #846fe2;
+    box-shadow: 0px 0px 6px  #5a508574; 
+}
+.top-bottom{
+    top:10px;
+    left: 18px;
+}
+
+
+/* empty contact */
+.contact-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #e1e1e12e;
+    color:#89898987 ;
+    padding: 25px;
+    border-radius: 12px;
+    display: block;
+}
+.ptop-bottom{
+    padding-block: 80px;
+}
+
+
+/* Favorites */
+.fav-icon svg{
+    width: 32px;
+    height: 32px;
+    padding: 10px;
+    color: white;
+    background-image: linear-gradient(135deg,#FFAD00 30%,#FF9000 70%,#FF7600 100%);
+    border-radius: 10px;
+}
+.favorites{
+    background-color: #FFF9EC;
+    padding: 14px 16px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.pad-32{
+    padding-block: 32px;
+}
+.container-style{
+    background-color: white;
+    box-shadow: 0 0 4px #bfbfbfbd;
+    border-radius: 12px;
+}
+
+
+/* Emergency */
+
+.emrg-icon svg{
+    width: 32px;
+    height: 32px;
+    padding: 10px;
+    color: white;
+    background-image: linear-gradient(135deg,#FB194D 30%,#F10034 70%,#EC0022 100%);
+    border-radius: 10px;
+}
+.emergency{
+    background-color:#FEF2F2;
+    padding: 14px 16px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+/* contact */
+.circle-star svg{
+    width: 20px;
+    height:20px;
+    border-radius: 50%;
+    background-color: #FFB900;
+    color: white;
+    padding: 4px;
+    border: 2px solid #fff;
+}
+
+.style{
+    width: 56px;
+    aspect-ratio: 1/1;
+     background-image:linear-gradient(135deg,#00ABE0 30%,#0087EF 70%,#006CF8 100%);
+    border-radius: 12px;
+    color: white;
+}
+
+.tel-icon svg{
+    width: 24px;
+    aspect-ratio: 1/1;
+    border-radius: 6px;
+    color: #155DFC;
+    background-color:#DBEAFE ;
+    padding: 7px;
+}
+
+.top-right{
+    top: -8px;
+    right: -3px;
+}
+.email-icon svg{
+    width: 28px;
+    aspect-ratio: 1/1;
+    color: #7F22FE;
+    background-color: #EDE9FE;
+    padding: 9px;
+    border-radius: 6px;
+}
+
+.location-icon svg{
+width: 28px;
+aspect-ratio: 1/1;
+color: #009966;
+background-color:#D0FAE5 ;
+padding: 9px;
+border-radius: 6px;
+}
+
+.style0{
+    background-color:#F3E8FF ;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+.styleemrg{
+    background-color:#FFF1F2 ;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.heart0 svg{
+    width: 10px;
+aspect-ratio: 1/1;
+border-radius: 50%;
+color: red;
+}
+.footer{
+    border-top:1px solid #bababa6c ;
+   
+}
+.tel1 svg{
+    width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#e3f8ed99 ;
+    color:#009966 ;
+    padding: 11px;
+    border-radius:6px ;
+    transition: background-color 0.3s ease;
+}
+.tel1 svg:hover{
+    background-color:#d5fde8 ;
+}
+
+.email1 svg{
+    width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#f5f3ff9e ;
+    color:#7F22FE;
+    padding: 11px;
+    border-radius:6px ;
+    transition:background-color 0.3s ease ;
+}
+
+.email1 svg:hover{
+   background-color:#d9d2fad2 ; 
+}
+.email-emrg svg{
+    width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#f5f3ff9e ;
+    color:#7F22FE;
+    padding: 11px;
+    border-radius:6px ;
+    transition:all 0.3s ease ;
+}
+
+.email-emrg svg:hover{
+   color:#FFB900;
+   background-color:#e4dffd8c ; 
+}
+
+.btn-email{
+    outline: none;
+    border: none;
+}
+
+.star svg{
+   width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#fefdf6e1 ;
+    color:#FFB900;
+    padding: 8px;
+    border-radius:6px ;
+    transition:background-color 0.3s ease ; 
+}
+.star svg:hover{
+    background-color:#FEF3C6 ; 
+}
+.heart svg{
+    width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#fff;
+    color:var(--gray-color);
+    padding: 11px;
+    border-radius:6px ;
+    transition:all 0.3s ease ; 
+}
+.heart svg:hover{
+     color:red;
+     background-color:#f7f7f7ac;
+}
+.penicl svg{
+    width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#fff;
+    color:var(--gray-color);
+    padding: 11px;
+    border-radius:6px ;
+    transition:all 0.3s ease ;
+}
+.penicl svg:hover{
+   color:#4F39F6;
+   background-color:#EEF2FF; 
+}
+.trash svg{
+    width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#fff;
+    color:var(--gray-color);
+    padding: 11px;
+    border-radius:6px ;
+    transition:all 0.3s ease ;
+}
+.trash svg:hover{
+     color:#EC003F;
+     background-color:#FFF1F2;
+}
+.background1{
+    background-color: white;
+    box-shadow: 0 0 4px #cccccc91;
+    padding: 16px 16px 12px 16px;
+    border-radius: 12px;
+    transition:all 0.3s ease ;
+}
+.background1:hover{
+    box-shadow: 0px 8px 15px #ccccccbe;
+    
+}
+/* emergecy */
+.circle-heart svg{
+    width: 20px;
+    height:20px;
+    border-radius: 50%;
+    background-color: #FF2056;
+    color: white;
+    padding: 4px;
+    border: 2px solid #fff;
+}
+.bottom-right{
+    bottom: -2px;
+    right: -3px;
+}
+.star2 svg{
+    width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#fff;
+    color:var(--gray-color);
+    padding: 9px;
+    border-radius:6px ;
+    transition:all 0.3s ease ;
+}
+.star2 svg:hover{
+    color:#FFB900;
+    background-color:#f0f0f0;
+}
+.heart2 svg{
+     width: 36px;
+    aspect-ratio: 1/1;
+    background-color:#fff7f7d8;
+    color:#FF2056;
+    padding: 10px;
+    border-radius:6px ;
+    transition:background-color 0.3s ease ;
+}
+.heart2 svg:hover{
+    background-color:#FFE4E6;
+}
+
+/*  */
+.tel3 svg{
+    width: 24px;
+    aspect-ratio: 1/1;
+    padding:7px ;
+    color: #30AF83;
+    background-color:#D0FAE5 ;
+    border-radius: 6px;
+}
+.tel4 svg{
+    width: 24px;
+    aspect-ratio: 1/1;
+    padding:7px ;
+    color: #EE134D;
+    background-color:#FFE4E6 ;
+    border-radius: 6px;
+}
+.pad-12{
+    padding: 12px;
+}
+.backstyle{
+    padding: 8px;
+    background-color: white;
+    border: 1px solid #c6c6c631;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+.backstyle:hover{
+  background-color: #FFFBEB;
+    border: 1px solid #fdeeb4;  
+}
+.backstyle:hover .tel3 svg{
+  color:white;
+    background-color:#00BC7D ; 
+}
+
+
+.backstyle1{
+    padding: 8px;
+    background-color: white;
+    border: 1px solid #fcdee18e;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+.backstyle1:hover{
+  background-color:#FFF1F2;
+    border: 1px solid #FFDFE2;  
+}
+
+.backstyle1:hover .tel4 svg{
+    color:white;
+    background-color:#FF2056 ;
+}
+
+/* div first character */
+.character{
+    width: 40px;
+    aspect-ratio: 1/1;
+    background-image:linear-gradient(135deg,#00ABE0 30%,#0087EF 70%,#006CF8 100%);
+    border-radius: 12px;
+    color: white;
+}
+
+
+.swal-confirm-btn {
+    background-image: linear-gradient(135deg ,#C62222 30%,#DC2626 70% ,#DC2626 100%);
+    padding: 10px 17px;
+    color: white;
+    font-size: 16px;
+    font-weight:500;
+    font-family: var(--font-body);
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    margin-right: 10px;
+    transition: background-image 0.3s ease ;
+}
+.swal-confirm-btn:hover{
+    background-image: linear-gradient(135deg,#C62222 30%,#C62222 70%,#C62222 100%);
+}
+
+.swal-cancel-btn {
+    background-color:#606773d3;
+   padding: 10px 17px;
+    color: white;
+    font-size: 16px;
+    font-weight:500;
+    font-family: var(--font-body);
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    transition:background-color 0.3s ease ;
+}
+
+.swal-cancel-btn:hover{
+     background-color:#606773;
+}
+
+
+
+

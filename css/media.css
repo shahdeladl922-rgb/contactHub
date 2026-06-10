@@ -1,0 +1,42 @@
+
+/* sm */
+
+@media (min-width: 576px){
+
+    .modal-dialog{
+    padding: 0px;
+}
+
+
+}
+
+/* md */
+
+@media (min-width: 768px){
+
+.modal-footer{
+   justify-content: center;  
+       flex-wrap:nowrap; 
+}
+
+
+}
+
+/* lg */
+
+@media (min-width: 992px){
+
+}
+
+/* xl */
+
+@media (min-width: 1200px){
+
+}
+
+/* xxl */
+
+
+@media (min-width: 1400px){
+    
+}

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactHub - Smart Contact Manager</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    
+
+
+
+<nav class="border-b py-3 fixed-top " id="navbar">
+    <div class="container px-lg-0">
+        <div class="d-flex justify-content-between align-items-center">
+<div class="d-flex gap-2 align-items-center">
+<div>
+    <i class="icon-nav"><svg class="svg-inline--fa fa-address-book" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="address-book" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M96 0C60.7 0 32 28.7 32 64V448c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V64c0-35.3-28.7-64-64-64H96zM208 288h64c44.2 0 80 35.8 80 80c0 8.8-7.2 16-16 16H144c-8.8 0-16-7.2-16-16c0-44.2 35.8-80 80-80zm-32-96a64 64 0 1 1 128 0 64 64 0 1 1 -128 0zM512 80c0-8.8-7.2-16-16-16s-16 7.2-16 16v64c0 8.8 7.2 16 16 16s16-7.2 16-16V80zM496 192c-8.8 0-16 7.2-16 16v64c0 8.8 7.2 16 16 16s16-7.2 16-16V208c0-8.8-7.2-16-16-16zm16 144c0-8.8-7.2-16-16-16s-16 7.2-16 16v64c0 8.8 7.2 16 16 16s16-7.2 16-16V336z"></path></svg></i>
+    </div>
+    <div>
+        <h1 class="f700-20 font-body mb-0">Contact<span class="purple">Hub</span></h1>
+        <p class="d-none font-body">Smart Contact Manager</p>
+    </div>
+</div>
+
+
+<div class="d-flex gap-2 align-items-center">
+<div class="">
+<button onclick="clearForm()" type="button" class="btn btn-primary btn-hover  btn-custom d-flex justify-content-center align-items-center gap-2" data-bs-toggle="modal" data-bs-target="#exampleModal">
+    <i class="plus-icon"><svg class="svg-inline--fa fa-plus" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="plus" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"></path></svg></i>
+<span class="d-none d-md-block font-body f700-14 mt-1">Add Contact</span>
+<span class="font-body f700-14 mt-1 d-md-none">Add</span>
+</button>
+
+
+<!-- Modal -->
+
+
+</div>
+
+<button class="border-0 btn-log d-none d-md-block">
+    <i class="icon-log"><svg class="svg-inline--fa fa-bell" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="bell" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M224 0c-17.7 0-32 14.3-32 32V51.2C119 66 64 130.6 64 208v18.8c0 47-17.3 92.4-48.5 127.6l-7.4 8.3c-8.4 9.4-10.4 22.9-5.3 34.4S19.4 416 32 416H416c12.6 0 24-7.4 29.2-18.9s3.1-25-5.3-34.4l-7.4-8.3C401.3 319.2 384 273.9 384 226.8V208c0-77.4-55-142-128-156.8V32c0-17.7-14.3-32-32-32zm45.3 493.3c12-12 18.7-28.3 18.7-45.3H224 160c0 17 6.7 33.3 18.7 45.3s28.3 18.7 45.3 18.7s33.3-6.7 45.3-18.7z"></path></svg></i>
+</button>
+<button class="border-0 btn-log d-none d-md-block">
+    <i class="icon-log"><svg class="svg-inline--fa fa-gear" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="gear" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M495.9 166.6c3.2 8.7 .5 18.4-6.4 24.6l-43.3 39.4c1.1 8.3 1.7 16.8 1.7 25.4s-.6 17.1-1.7 25.4l43.3 39.4c6.9 6.2 9.6 15.9 6.4 24.6c-4.4 11.9-9.7 23.3-15.8 34.3l-4.7 8.1c-6.6 11-14 21.4-22.1 31.2c-5.9 7.2-15.7 9.6-24.5 6.8l-55.7-17.7c-13.4 10.3-28.2 18.9-44 25.4l-12.5 57.1c-2 9.1-9 16.3-18.2 17.8c-13.8 2.3-28 3.5-42.5 3.5s-28.7-1.2-42.5-3.5c-9.2-1.5-16.2-8.7-18.2-17.8l-12.5-57.1c-15.8-6.5-30.6-15.1-44-25.4L83.1 425.9c-8.8 2.8-18.6 .3-24.5-6.8c-8.1-9.8-15.5-20.2-22.1-31.2l-4.7-8.1c-6.1-11-11.4-22.4-15.8-34.3c-3.2-8.7-.5-18.4 6.4-24.6l43.3-39.4C64.6 273.1 64 264.6 64 256s.6-17.1 1.7-25.4L22.4 191.2c-6.9-6.2-9.6-15.9-6.4-24.6c4.4-11.9 9.7-23.3 15.8-34.3l4.7-8.1c6.6-11 14-21.4 22.1-31.2c5.9-7.2 15.7-9.6 24.5-6.8l55.7 17.7c13.4-10.3 28.2-18.9 44-25.4l12.5-57.1c2-9.1 9-16.3 18.2-17.8C227.3 1.2 241.5 0 256 0s28.7 1.2 42.5 3.5c9.2 1.5 16.2 8.7 18.2 17.8l12.5 57.1c15.8 6.5 30.6 15.1 44 25.4l55.7-17.7c8.8-2.8 18.6-.3 24.5 6.8c8.1 9.8 15.5 20.2 22.1 31.2l4.7 8.1c6.1 11 11.4 22.4 15.8 34.3zM256 336a80 80 0 1 0 0-160 80 80 0 1 0 0 160z"></path></svg></i>
+</button>
+
+<div class="ms-md-1">
+    <img src="images/avatar-4.jpg" alt="avatar-4" class="">
+</div>
+
+</div>
+
+
+
+        </div>
+    </div>
+</nav>
+
+
+<main class="main-content ">
+   <div class="container px-0">
+
+
+    <section class="section">
+       
+    <div class="row gy-3 ">
+
+<div class="col-6 col-md-4  flex-fill">
+<div class="d-flex gap-2 align-items-center" id="total">
+<div><i class="people-icon"><svg class="svg-inline--fa fa-users" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="users" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" data-fa-i2svg=""><path fill="currentColor" d="M144 0a80 80 0 1 1 0 160A80 80 0 1 1 144 0zM512 0a80 80 0 1 1 0 160A80 80 0 1 1 512 0zM0 298.7C0 239.8 47.8 192 106.7 192h42.7c15.9 0 31 3.5 44.6 9.7c-1.3 7.2-1.9 14.7-1.9 22.3c0 38.2 16.8 72.5 43.3 96c-.2 0-.4 0-.7 0H21.3C9.6 320 0 310.4 0 298.7zM405.3 320c-.2 0-.4 0-.7 0c26.6-23.5 43.3-57.8 43.3-96c0-7.6-.7-15-1.9-22.3c13.6-6.3 28.7-9.7 44.6-9.7h42.7C592.2 192 640 239.8 640 298.7c0 11.8-9.6 21.3-21.3 21.3H405.3zM224 224a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zM128 485.3C128 411.7 187.7 352 261.3 352H378.7C452.3 352 512 411.7 512 485.3c0 14.7-11.9 26.7-26.7 26.7H154.7c-14.7 0-26.7-11.9-26.7-26.7z"></path></svg></i></div>
+<div>
+    <p class="mb-0 f500-11 font-body gray2">Total</p>
+    <p class="mb-0 f700-20 font-body black" id="totalContact">0</p>
+</div>
+</div>
+</div>
+<div class="col-6 col-md-4  flex-fill" >
+<div class="d-flex gap-2 align-items-center" id="total">
+<div><i class="star1-icon"><svg class="svg-inline--fa fa-star" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"></path></svg></i></div>
+<div>
+    <p class="mb-0 f500-11 font-body gray2">Favorites</p>
+    <p class="mb-0 f700-20 font-body black" id="favTotal">0</p>
+</div>
+</div>
+</div>
+<div class="col-6 col-md-4  ">
+<div class="d-flex gap-2 align-items-center" id="total">
+<div><i class="heart1-icon"><svg class="svg-inline--fa fa-heart-pulse" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="heart-pulse" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M228.3 469.1L47.6 300.4c-4.2-3.9-8.2-8.1-11.9-12.4h87c22.6 0 43-13.6 51.7-34.5l10.5-25.2 49.3 109.5c3.8 8.5 12.1 14 21.4 14.1s17.8-5 22-13.3L320 253.7l1.7 3.4c9.5 19 28.9 31 50.1 31H476.3c-3.7 4.3-7.7 8.5-11.9 12.4L283.7 469.1c-7.5 7-17.4 10.9-27.7 10.9s-20.2-3.9-27.7-10.9zM503.7 240h-132c-3 0-5.8-1.7-7.2-4.4l-23.2-46.3c-4.1-8.1-12.4-13.3-21.5-13.3s-17.4 5.1-21.5 13.3l-41.4 82.8L205.9 158.2c-3.9-8.7-12.7-14.3-22.2-14.1s-18.1 5.9-21.8 14.8l-31.8 76.3c-1.2 3-4.2 4.9-7.4 4.9H16c-2.6 0-5 .4-7.3 1.1C3 225.2 0 208.2 0 190.9v-5.8c0-69.9 50.5-129.5 119.4-141C165 36.5 211.4 51.4 244 84l12 12 12-12c32.6-32.6 79-47.5 124.6-39.9C461.5 55.6 512 115.2 512 185.1v5.8c0 16.9-2.8 33.5-8.3 49.1z"></path></svg></i></div>
+<div>
+    <p class="mb-0 f500-11 font-body gray2">Emergency</p>
+    <p class="mb-0 f700-20 font-body black" id="emrgTotal">0</p>
+</div>
+</div>
+</div>
+    </div>
+
+    </section>
+
+
+
+<div class="row ">
+
+    <div class="col-12 col-lg-9">
+        <!-- search -->
+   <section class="contact" id="">
+<div class="mb-3">
+    <div>
+        <h2 class="f700-24 black mb-0 font-body">All Contacts</h2>
+        <p class="f400-14 gray2 mb-0 font-body mt-1">Manage and organize your 0 contacts</p>
+    </div>
+</div>
+
+<div class="position-relative">
+    <div class="position-absolute top-bottom"><i class="search-icon"><svg class="svg-inline--fa fa-magnifying-glass" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="magnifying-glass" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"></path></svg></i></div>
+    <input oninput="searchByContacttName(this)" type="text" id="searchForContact" class="w-100 gray f400-14 search font-body" placeholder="Search by name, phone, or email...">
+</div>
+   </section>
+   
+   
+<section>
+<!-- contact -->
+<div class="mt-3 mb-3">
+<div class="row gy-3" id="productContact">
+<div class="ptop-bottom d-flex flex-column justify-content-center align-items-center">
+        <div>
+            <div class="d-flex justify-content-center align-items-center"><svg class="contact-icon svg-inline--fa fa-address-book" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="address-book" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M96 0C60.7 0 32 28.7 32 64V448c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V64c0-35.3-28.7-64-64-64H96zM208 288h64c44.2 0 80 35.8 80 80c0 8.8-7.2 16-16 16H144c-8.8 0-16-7.2-16-16c0-44.2 35.8-80 80-80zm-32-96a64 64 0 1 1 128 0 64 64 0 1 1 -128 0zM512 80c0-8.8-7.2-16-16-16s-16 7.2-16 16v64c0 8.8 7.2 16 16 16s16-7.2 16-16V80zM496 192c-8.8 0-16 7.2-16 16v64c0 8.8 7.2 16 16 16s16-7.2 16-16V208c0-8.8-7.2-16-16-16zm16 144c0-8.8-7.2-16-16-16s-16 7.2-16 16v64c0 8.8 7.2 16 16 16s16-7.2 16-16V336z"></path></svg></div>
+<p class="f500-16 font-body mb-0 gray2 text-center mt-3">No contacts found</p>
+<p class="f400-14 font-body mb-0 gray3 text-center mt-1">Click "Add Contact" to get started</p>
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+</div>
+
+
+
+
+
+<div class="col-12 col-lg-3">
+    <section class="mb-3">
+            <div class="container-style">
+        <div class="favorites">
+            <div class="d-flex gap-2 align-items-center">
+                <div><i class="fav-icon"><svg class="svg-inline--fa fa-star" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"></path></svg></i></div>
+<div>
+    <h2 class="mb-0 f600-14 font-body">Favorites</h2>
+    <p class="mb-0 font-body f400-10 gray2">Quick access</p>
+</div>
+            </div>
+        </div>
+<div>
+
+    
+<!-- in case exit contact in favorites -->
+<div class="row pad-12 gy-2" id="favoriteDisplay">
+    <div class="d-flex justify-content-center align-items-center pad-32">
+            <p class="f400-14 font-body gray3 mb-0">No favorites yet</p>
+        </div>
+</div>
+</div>
+</div>
+       
+    </section>
+
+    <section>
+            <div class="container-style">
+        <div class="emergency">
+            <div class="d-flex gap-2 align-items-center">
+                <div><i class="emrg-icon"><svg class="svg-inline--fa fa-heart-pulse" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="heart-pulse" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M228.3 469.1L47.6 300.4c-4.2-3.9-8.2-8.1-11.9-12.4h87c22.6 0 43-13.6 51.7-34.5l10.5-25.2 49.3 109.5c3.8 8.5 12.1 14 21.4 14.1s17.8-5 22-13.3L320 253.7l1.7 3.4c9.5 19 28.9 31 50.1 31H476.3c-3.7 4.3-7.7 8.5-11.9 12.4L283.7 469.1c-7.5 7-17.4 10.9-27.7 10.9s-20.2-3.9-27.7-10.9zM503.7 240h-132c-3 0-5.8-1.7-7.2-4.4l-23.2-46.3c-4.1-8.1-12.4-13.3-21.5-13.3s-17.4 5.1-21.5 13.3l-41.4 82.8L205.9 158.2c-3.9-8.7-12.7-14.3-22.2-14.1s-18.1 5.9-21.8 14.8l-31.8 76.3c-1.2 3-4.2 4.9-7.4 4.9H16c-2.6 0-5 .4-7.3 1.1C3 225.2 0 208.2 0 190.9v-5.8c0-69.9 50.5-129.5 119.4-141C165 36.5 211.4 51.4 244 84l12 12 12-12c32.6-32.6 79-47.5 124.6-39.9C461.5 55.6 512 115.2 512 185.1v5.8c0 16.9-2.8 33.5-8.3 49.1z"></path></svg></i></div>
+<div>
+    <h2 class="mb-0 f600-14 font-body">Emergency</h2>
+    <p class="mb-0 font-body f400-10 gray2">Urgent contacts</p>
+</div>
+            </div>
+        </div>
+<div>
+    
+
+<div class="row pad-12 gy-2" id="emergecyDisplay">
+<div class="d-flex justify-content-center align-items-center pad-32 ">
+        <p class="f400-14 font-body gray3 mb-0">No emergency contacts</p>
+    </div> 
+</div>
+</div>
+</div>
+      
+    </section>
+
+</div>
+</div>
+</div>
+</main>
+
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content form form-container">
+      <div class="modal-header">
+        <h2 class="modal-title f700-20" id="exampleModalLabel">Add New Contact</h2>
+        <button type="button" class="btn-close d-flex align-items-center justify-content-center" data-bs-dismiss="modal" aria-label="Close"><i class="close-icon">
+            <svg class="svg-inline--fa fa-xmark" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="xmark" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" data-fa-i2svg=""><path fill="currentColor" d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"></path></svg>
+        </i>
+        </button>
+      </div>
+      <div class="modal-body ">
+       <form action="">
+
+<div class="d-flex flex-column justify-content-center align-items-center gap-2 mb-2">
+<div class="d-flex justify-content-center align-items-center photo-wraper">
+      <img id="previewImage" class="d-none img-fluid " />
+      <span id="nameLetter" class="letter d-none photo-icon font-body f700-30">A</span>
+    <i id="defaultIcon" class="photo-icon"><svg class="svg-inline--fa fa-user" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="user" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"></path></svg></i>
+</div>
+<label for="photoImage" class="d-flex justify-content-center align-items-center gap-2 label-photo "><i class="camera"><svg class="svg-inline--fa fa-camera" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="camera" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M149.1 64.8L138.7 96H64C28.7 96 0 124.7 0 160V416c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V160c0-35.3-28.7-64-64-64H373.3L362.9 64.8C356.4 45.2 338.1 32 317.4 32H194.6c-20.7 0-39 13.2-45.5 32.8zM256 192a96 96 0 1 1 0 192 96 96 0 1 1 0-192z"></path></svg></i>
+<span class="f500-14 mt-1 gray">Change Photo</span>
+<input type="file" name="" id="photoImage" accept="image/*" class="">
+</label>
+</div>
+<!-- fullname -->
+<div class="mb-3">
+    <label for="fullName" class="font-body f500-14 mb-1">Full Name <span class="text-danger">*</span></label>
+    <input oninput="validateContactInput(this)" type="text" required id="fullName" value="" class="w-100 font-body f500-14  input-style " placeholder="Enter full name">
+    <span class="f400-12 font-body text-danger d-none">Name should contain only letters and spaces (2-50 characters)</span>
+</div>
+<!-- phone number -->
+<div class="mb-3">
+    <label for="phoneNumber" class="font-body f500-14 mb-1">Phone Number <span class="text-danger">*</span></label>
+    <input oninput="validateContactInput(this)" type="text" required id="phoneNumber" value="" class="w-100 font-body f500-14  input-style" placeholder="e.g., 01012345678">
+    <span class="f400-12 font-body text-danger d-none">Please enter a valid Egyptian phone number</span>
+</div>
+<!-- email address -->
+<div class="mb-3">
+    <label for="emailAddress" class="font-body f500-14 mb-1">Email Address</label>
+    <input oninput="validateContactInput(this)" type="email"  id="emailAddress" value="" class="w-100 font-body f500-14  input-style" placeholder="name@example.com">
+    <span class="f400-12 font-body text-danger d-none">Please enter a valid email address</span>
+</div>
+<!-- address -->
+<div class="mb-3">
+    <label for="address" class="font-body f500-14 mb-1">Address</label>
+    <input oninput="validateContactInput(this)" type="text" required id="address" value="" class="w-100 font-body f500-14  input-style" placeholder="Enter address">
+</div>
+<!-- group -->
+
+<div class="mb-3 d-flex flex-column ">
+    <label for="selectedGroup" class="font-body f500-14 mb-1">Group</label>
+    <select oninput="validateContactInput(this)" name="" id="selectedGroup" class="font-body f500-14 input-style">
+        <option value="">Select a group</option>
+        <option value="Family">Family</option>
+        <option value="Friends">Friends</option>
+        <option value="Work">Work</option>
+        <option value="School">School</option>
+        <option value="Other">Other</option>
+    </select>
+</div>
+<!-- textarea -->
+<div class="d-flex flex-column mb-3">
+    <label for="description" class="font-body f500-14 mb-1">Notes</label>
+    <textarea oninput="validateContactInput(this)" name="" id="description" placeholder="Add notes about this contact" class="font-body f500-14 input-style"></textarea>
+</div>
+
+<!-- checkbox -->
+
+<div class="d-flex  gap-2 gap-lg-3">
+    <label for="favorite" class="d-flex align-items-center gap-1">
+        <input type="checkbox" id="favorite">
+        <span class="font-body f500-14">
+            <i class="star-icon"><svg class="svg-inline--fa fa-star" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="star" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" data-fa-i2svg=""><path fill="currentColor" d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"></path></svg></i>
+            Favorite
+        </span>
+    </label>
+    <label for="emergency" class="d-flex align-items-center gap-1">
+        <input type="checkbox" id="emergency">
+        <span class="font-body f500-14">
+            <i class="heart-icon"><svg class="svg-inline--fa fa-heart-pulse" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="heart-pulse" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M228.3 469.1L47.6 300.4c-4.2-3.9-8.2-8.1-11.9-12.4h87c22.6 0 43-13.6 51.7-34.5l10.5-25.2 49.3 109.5c3.8 8.5 12.1 14 21.4 14.1s17.8-5 22-13.3L320 253.7l1.7 3.4c9.5 19 28.9 31 50.1 31H476.3c-3.7 4.3-7.7 8.5-11.9 12.4L283.7 469.1c-7.5 7-17.4 10.9-27.7 10.9s-20.2-3.9-27.7-10.9zM503.7 240h-132c-3 0-5.8-1.7-7.2-4.4l-23.2-46.3c-4.1-8.1-12.4-13.3-21.5-13.3s-17.4 5.1-21.5 13.3l-41.4 82.8L205.9 158.2c-3.9-8.7-12.7-14.3-22.2-14.1s-18.1 5.9-21.8 14.8l-31.8 76.3c-1.2 3-4.2 4.9-7.4 4.9H16c-2.6 0-5 .4-7.3 1.1C3 225.2 0 208.2 0 190.9v-5.8c0-69.9 50.5-129.5 119.4-141C165 36.5 211.4 51.4 244 84l12 12 12-12c32.6-32.6 79-47.5 124.6-39.9C461.5 55.6 512 115.2 512 185.1v5.8c0 16.9-2.8 33.5-8.3 49.1z"></path></svg></i>
+            Emergency
+        </span></label>
+</div>
+       </form>
+      </div>
+
+      <div class="modal-footer gap-2">
+        <button type="button" class="m-0 btn btn-secondary  order-2  font-body f600-14 custom col-12 col-md-6" data-bs-dismiss="modal" id="btnCancel">Cancel</button>
+        <button onclick="addContact()" type="button" class="m-0 mb-2 btn btn-primary order-md-2 font-body f600-14 custom shadow col-12 col-md-6" id="btnSaveContact">
+          <i class="true-icon"><svg class="svg-inline--fa fa-check" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="check" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></svg></i>
+          Save Contact</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
